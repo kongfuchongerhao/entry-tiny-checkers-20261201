@@ -1,7 +1,7 @@
 import json,os,sys,urllib.request,urllib.error
 E=os.environ.get("MAKEFUN_ENV_URL") or sys.exit("MAKEFUN_ENV_URL is not set")
 F="abcdefgh"
-G=8000
+G=10000
 M=99999
 class A(Exception):pass
 S=[((i%4)*2+(i//4)%2,i//4) for i in range(32)]
