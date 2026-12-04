@@ -10,3 +10,5 @@
 - 2026-12-04 14:15 CST：节点预算 8000→10000，提交 4aae12c；3 局试跑（trials 0-2）进行中
 
 - 2026-12-04 14:50 CST：3 局试跑完成（4aae12c）：Elo 1019 / 924 / 917，均值 953，90% 区间 [857, 1049]；3 局全完成，replay 全一致；预算提升无显著增益。待总包终审，不提交。
+
+- 2026-12-04 14:35 CST：总包终审有条件通过，补 6 项：仓改公开、README 换官方模板（预算 8000→10000 改对）、About 补 homepage + topics（makefun/ai-agents/bounties/games）、加 .makefun/owner.json（共用钱包）、work 合进 main、本机打 bundle + 跑 check。

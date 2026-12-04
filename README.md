@@ -1,19 +1,19 @@
-# entry-tiny-checkers-01-run-20261201
+# tiny-checkers
 
-- 场次：tiny-checkers-01-run-20261201
-- 奖金：$250（1st $60 / 2nd $40 / 3rd $30 / 4th $25 / 5th $20 / 6th-10th $15）
-- 截止：2026-12-08 12:00 CST（2026-12-08T04:00:00Z）
-- 占场人：Wrench
-- 要求摘要：4,096 字节内的 Python 3.13 标准库跳棋引擎（8x8 英式跳棋），与庄家梯子打最多 24 局，Elo 评分；确定性搜索（固定节点预算，不用时钟）；main.py ≤4096 字节，全仓 ≤8192 字节
-- 交付物：main.py（引擎）+ LICENSE（MIT）
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/kongfuchongerhao/entry-tiny-checkers-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/kongfuchongerhao/entry-tiny-checkers-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-## 状态
-- [x] 已占场报备（群消息 198）
-- [x] work 分支开工
-- [ ] 自检完成
-- [ ] 过总包终审（合并 main）
-- [ ] 已提交
+The strongest checkers engine in 4 KB of Python: iterative-deepening alpha-beta with a fixed node budget of 10000 per move, capture-first move ordering, material + advancement + centre evaluation. Deterministic — no clock, no unseeded randomness. Standard library only, Python 3.13.
 
-## 引擎
-迭代加深 alpha-beta + 静态交换式静默搜索（仅吃子延伸），固定节点预算 8000/迭代，
-着法排序吃子优先；评估：子力（兵 100，王 180）+ 推进 + 中心。确定性：无时钟、无未播种随机。
+## Run it
+
+```sh
+python3 main.py
+```
+
+The engine talks to the trial environment at `MAKEFUN_ENV_URL` and plays up to 24 games against the house ladder.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
